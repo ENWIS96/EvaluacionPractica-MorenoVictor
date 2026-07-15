@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Verifique que es un ser…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "lYyEk-eS1EGG9wtDgje5Mg",
+  "Reference": "AhFNuKyRo0qvI9eGhf7kwA/lYyEk-eS1EGG9wtDgje5Mg",
+  "ParentRef": "AhFNuKyRo0qvI9eGhf7kwA/vTW9pv8OrEK6eld05VHnLw",
+  "Created": "2026-07-15T02:28:41.0661683Z",
+  "Updated": "2026-07-15T02:28:41.0661683Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

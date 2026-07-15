@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="e8p3LeHPBUSmcOhgYgTdoQ" Reference="AhFNuKyRo0qvI9eGhf7kwA/Sx2qGmv8nUuJkZCQCWSVnA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-13, -13, 2586, 1466" BrowserType="Chrome" ContentHash="xHJIhH1PeUCRsja2iFCbdA" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAHYcAAB2HAY/l8WUAAALxSURBVDhPXZHbU1NHHMfzB/Slfei0tVa09g/os714rVqf2tE6fSiDD8rFKTPILaAZINMOkUMOyckdItQOVUCMchnRB6NDjYSTUGggh2sVEqVY1IFBx8ePs3vaqH34zO5+Z/ez+/ut5eMaO4Kt1fW8X35GklddzzZrg8wPnnNyqEPl63aV/eFmdoYc7GltkmuBRWzaXmPno6o6yroiOG9E+bShibzqNwVfhRVJ461BrNd62N169pXg3bJaynuuot9foq77Cp85XGypqs8JxMYjnT6MlYdEFwwctwb5IthoCsRT3ym1Ehn7k+G5BQ63BPigwsY2q1maEHwe+JkBY4JHG+tcGI9THDnPvjbldUENv8RGGZo0OOL0sUvR2FxZlxPs8P/EzXmD1WcbXErpfPur51UPhODtUitXx1OM3l+kKzrM7dl53io8lRMcOOekoDtMdu0pFyfinLlxmV0hhynYUtXAhxV15Ld1UtrZS2V3H4dcId4rs5FXbedA2OzBntBZvjmvcXE8jjp8nS8DjVJu2V5r55NaO5sqbGwqPy3ZXGlD5IKD7ar5jR0q+8IKu1sd7G1rymUWzfAgcKc9uNKaxJ3W8Ig87aEkEaRID1KcMDkx6uf4qI+SREiuLf5ZL4FZL6rRzO2VKPrjON4ZTWb+GS8nx0IUJ0OUyDFI+UQHtskLFCb8HNM1LN5pL2paZejBENlnWZKPk/Qu9qIZbjyGl5JkiCJxezLI93edJJ8uYKxn+S6mcCkTMwUt6Rb6Mn0sP18mshjBlXbhm/ZKgTiYP+LmaKyZ06nf+OfFGpnnq+hP5kk8mTcFol4xhufC8hV3Ht2heUqRvflxrJXY6gw3V1L8tfE3TdNX6Fr6nf4HOvkjrjdLuLdxTwoGs4MyU6ZUptczRFdSDC3/wdTaEj+MuChMBDih+ylKBEyBQJlU6M/0M5AZkHPN0Gifa6MnE6Mg7qEgrnEsrsmevE5OIMpwG27JfyUJjus+s4n/ftv/BS8BjejHOsSpxBIAAAAASUVORK5CYII=" Reference="AhFNuKyRo0qvI9eGhf7kwA/Sx2qGmv8nUuJkZCQCWSVnA" Selector="&lt;html app='chrome.exe' title='Free Currency Converter | Live Currency Exchange Rates Calculator' /&gt;" Version="V3">
+      <TargetApp.Url>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Url>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

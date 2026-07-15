@@ -1,0 +1,14 @@
+﻿{
+  "Name": "US Dollar (USD)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "JmzqA9nZckmxKKIaF3zqtw",
+  "Reference": "AhFNuKyRo0qvI9eGhf7kwA/JmzqA9nZckmxKKIaF3zqtw",
+  "ParentRef": "AhFNuKyRo0qvI9eGhf7kwA/vTW9pv8OrEK6eld05VHnLw",
+  "Created": "2026-07-15T14:32:06.4218122Z",
+  "Updated": "2026-07-15T14:32:06.4218122Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

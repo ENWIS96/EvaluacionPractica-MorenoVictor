@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="36D1VvjtX0eOjqA1qbfRaw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="exchange-rates.org/converter" DesignTimeRectangle="479, 935, 346, 74" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='KSUV2' tag='DIV' /&gt;&lt;webctrl shadowhostid='' tag='IFRAME' /&gt;&lt;webctrl tag='BODY' /&gt;&lt;webctrl class='yTcSq8' shadowhostid='' tag='SPAN' /&gt;" Guid="6c32c4fb-85d0-42b2-baf5-5a89a3b5b08d" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Un momento…' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="cc0d394cb0f357d2e9d66906fb47687f.jpg" xmlns="">0_UAU6nBbf0qVHCvE17Qibw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

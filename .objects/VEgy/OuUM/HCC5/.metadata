@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Free Currency Converter  Live Currency(2)",
+  "Type": "Screen",
+  "Id": "HCC5e-KoekiP1uc-R90fJA",
+  "Reference": "AhFNuKyRo0qvI9eGhf7kwA/HCC5e-KoekiP1uc-R90fJA",
+  "ParentRef": "AhFNuKyRo0qvI9eGhf7kwA/OuUMMQ7VvUee6tObxvGoNw",
+  "Created": "2026-07-15T02:11:56.5303499Z",
+  "Updated": "2026-07-15T02:11:56.5303499Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
